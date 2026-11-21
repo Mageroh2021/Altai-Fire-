@@ -121,7 +121,7 @@
             </li>
             <li><a href="#projects" class="nav-link">Services &amp; Support</a></li>
             <li><a href="#contact" class="nav-link">Partners</a></li>
-            <li><a href="#contact" class="nav-link">Contact</a></li>
+            <li class="button-red"><a href="#contact" class="nav-link">Contact</a></li>
           </ul>
         </nav>
       </div>
@@ -312,7 +312,7 @@
       </div>
 
       <div class="wrap partner-logos">
-        <h3>Trusted by industry</h3>
+        <h3>Trusted by industries</h3>
         <div class="logos">
           <div class="prt-logo"><img src="./assets/icons/dspa-logo.webp" alt="" srcset=""></div>
           <div class="prt-logo"><img src="./assets/icons/dspa-logo.webp" alt="" srcset=""></div>
@@ -326,9 +326,45 @@
 
     <section id="services" class="services">
       <div class="wrap">
-        <div class="eyebrow">Services &amp; support</div>
-        <h2>Installation, inspection and 24/7 backup</h2>
-        <p class="lead">From site survey and design to installation, commissioning, scheduled servicing and emergency call-outs, we keep your systems ready to work the moment they are needed.</p>
+        <div class="eyebrow">Services &amp; Support</div>
+        <h2>Expert installation, inspection, and 24/7 support</h2>
+        <p class="lead-1">
+          From site surveys and system design to installation, commissioning, and
+          scheduled maintenance, we help keep your fire protection systems ready.
+          When you need us most, our team is available around the clock for emergency
+          support.
+        </p>
+        <div class="grid">
+          <div class="card">
+            <div class="ic" aria-hidden="true">🛠️</div>
+            <h3>Maintenance &amp; Repairs</h3>
+            <p>
+              Keep your systems reliable with routine servicing, fault diagnosis,
+              and prompt repairs by experienced technicians.
+            </p>
+            <a class="more" href="#contact">Request a service →</a>
+          </div>
+
+          <div class="card">
+            <div class="ic" aria-hidden="true">📋</div>
+            <h3>Consultation &amp; Design</h3>
+            <p>
+              Get practical advice and system recommendations tailored to your site,
+              risks, and operational requirements.
+            </p>
+            <a class="more" href="#contact">Talk to an expert →</a>
+          </div>
+
+          <div class="card">
+            <div class="ic" aria-hidden="true">🚨</div>
+            <h3>24/7 Emergency Support</h3>
+            <p>
+              Reach our team for urgent assistance, system issues, and emergency
+              call-outs—day or night.
+            </p>
+            <a class="more" href="#contact">Get support →</a>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -340,37 +376,77 @@
       </div>
     </section>
 
-    <section id="partner">
-      <div class="wrap">
-        <div class="eyebrow">Partner with us</div>
-        <h2>Become an Altai Fire distributor partner</h2>
-        <p class="lead">Join our network of established service providers and bring dependable fire protection to your region.</p>
-        <a class="btn" href="#contact">Apply now</a>
-      </div>
-    </section>
+    <section class="contact-section" id="contact">
+      <div class="wrap contact-layout">
+        <div class="contact-intro">
+          <div class="eyebrow">LET’S TALK</div>
+          <h2>Good protection starts with a conversation.</h2>
+          <p>
+            Tell us what you’re protecting and what support you need. We’ll help you
+            find the right next step.
+          </p>
 
-    <section class="contact-section alt" id="contact">
-      <div class="wrap">
-        <div class="eyebrow">Reach us</div>
-        <h2>Tell us what you need to protect</h2>
-        <form id="f">
-          <div class="two">
-            <input name="name" placeholder="Full name" required>
-            <input name="company" placeholder="Company">
+          <div class="contact-details">
+            <span class="contact-detail-icon" aria-hidden="true">↗</span>
+            <div>
+              <strong>Prefer to email?</strong>
+              <a href="mailto:YOUR-EMAIL">YOUR-EMAIL</a>
+            </div>
           </div>
+        </div>
+
+        <form class="contact-form" id="f">
+          <h3>Send us an enquiry</h3>
+          <p class="form-note">We’ll get back to you as soon as we can.</p>
+
           <div class="two">
-            <input name="email" type="email" placeholder="Email" required>
-            <input name="phone" placeholder="Phone">
+            <label for="contact-name">
+              Your name
+              <input id="contact-name" name="name" autocomplete="name"
+                    placeholder="e.g. Alex Morgan" required>
+            </label>
+
+            <label for="contact-company">
+              Company <span>Optional</span>
+              <input id="contact-company" name="company" autocomplete="organization"
+                    placeholder="Company name">
+            </label>
           </div>
-          <select name="topic">
-            <option>I’d like to book a free fire risk assessment</option>
-            <option>I’d like to book a fire investigation</option>
-            <option>I need a quote</option>
-            <option>I want to become a partner</option>
-          </select>
-          <textarea name="message" rows="4" placeholder="Message"></textarea>
-          <button class="btn" type="submit">Send enquiry</button>
-          <div id="msg"></div>
+
+          <div class="two">
+            <label for="contact-email">
+              Email address
+              <input id="contact-email" name="email" type="email"
+                    autocomplete="email" placeholder="you@company.com" required>
+            </label>
+
+            <label for="contact-phone">
+              Phone <span>Optional</span>
+              <input id="contact-phone" name="phone" type="tel"
+                    autocomplete="tel" placeholder="+254 …">
+            </label>
+          </div>
+
+          <label for="contact-topic">
+            What can we help with?
+            <select id="contact-topic" name="topic" required>
+              <option value="" disabled selected>Choose a topic</option>
+              <option value="risk-assessment">Fire risk assessment</option>
+              <option value="investigation">Fire investigation</option>
+              <option value="quote">Request a quote</option>
+              <option value="partnership">Partnership enquiry</option>
+              <option value="other">Something else</option>
+            </select>
+          </label>
+
+          <label for="contact-message">
+            A few details <span>Optional</span>
+            <textarea id="contact-message" name="message" rows="4"
+                      placeholder="Tell us a little about your site or needs."></textarea>
+          </label>
+
+          <button class="btn" type="submit">Send my enquiry <span aria-hidden="true">→</span></button>
+          <div id="msg" role="status" aria-live="polite"></div>
         </form>
       </div>
     </section>
@@ -386,12 +462,17 @@
           </div>
           <div>
             <h4>Products</h4>
-            <a href="#products">Water mist</a><a href="#products">Aerosol</a><a href="#products">Foam</a>
+            <a href="#products">Products</a>
+            <a href="#products">Applications</a>
+            <a href="#products">Aerosol</a>
+            <a href="#products">Nitrogen Generators - N2 Gen</a>
+            <a href="#products">Commpressed</a>
           </div>
           <div>
             <h4>Quick links</h4>
-            <a href="#about">About us</a>
-            <a href="#services">Services &amp; support</a>
+            <a href="#about">About Us</a>
+            <a href="#products">Aerosol</a>
+            <a href="#services">Services & Support</a>
             <a href="#solutions">Fixed &amp; mobile solutions</a>
           </div>
           <div>
