@@ -1206,7 +1206,9 @@ SECTIONS - CONTACTS
 
 .contact-section {
   padding: 96px 0;
-  background: #f3f6f7;
+  background: url(./assets/images/fire-extinguisher.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
   color: var(--text);
 }
 
