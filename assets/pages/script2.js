@@ -1,8 +1,7 @@
 const data={
   "4.5":{rating:"12-1, 12-5",time:"4.8kg - 5.5kg",range:"Up to 150 m³",weight:"25sec - 35sec"},
-  "6":{rating:"11/1, 11/7",time:"25sec - 35sec",range:"Up to 150 m³",weight:"4.8kg - 5.5kg"},
-  "9":{rating:"8/1,  8/2",time:"25sec - 35sec",range:"Up to 150 m³",weight:"4.8kg - 5.5kg"},
-  "9":{rating:"5/1, 5/4",time:"25sec - 35sec",range:"Up to 150 m³",weight:"4.8kg - 5.5kg"}
+  "6":{rating:"11/1, 11/7",time:"4.8kg - 5.5kg",range:"Up to 150 m³",weight:"25sec - 35sec"},
+  "9":{rating:"8/1,  8/2",time:"4.8kg - 5.5kg",range:"Up to 150 m³",weight:"25sec - 35sec"}
 };
 let qty=1,size="9";
 const $=id=>document.getElementById(id);
